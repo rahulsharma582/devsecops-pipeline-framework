@@ -39,9 +39,13 @@ flowchart TD
 ├── .github/workflows/
 │   └── terraform-ci.yml
 ├── terraform/
-│   └── main.tf
+│   ├── main.tf
+│   └── .gitkeep
 ├── docs/
-│   └── plan-apply-controls.md
+│   ├── plan-apply-controls.md
+│   └── branch-protection.md
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
